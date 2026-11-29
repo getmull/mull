@@ -17,7 +17,7 @@
     "test:e2e:ai": "playwright test --config=playwright.ai.config.ts"
   },
   "dependencies": {
-    "@ai-sdk/anthropic": "^3.0.92",
+    "@ai-sdk/anthropic": "^4.0.109",
     "@ai-sdk/openai": "^3.0.80",
     "@ai-sdk/openai-compatible": "^2.0.56",
     "@supabase/ssr": "^0.12.4",
